@@ -1,6 +1,6 @@
 > This Wiki page contains instructions specific to members of Supertype Fellowship. 
 
-### [Supertype Fellowship's](https://fellowship.supertype.ai) Unittest Challenge
+### [Supertype Fellowship's](https://fellowship.supertype.ai) Unit Test Challenge
 
 To successfully complete a Challenge and obtain the corresponding badges, you must submit a Pull Request to this repository that either:
 - Increases the test coverage of the codebase by at least 2%
